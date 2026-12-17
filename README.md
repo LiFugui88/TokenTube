@@ -4,9 +4,9 @@
 
 [下载安装包](https://github.com/LiFugui88/TokenTube/releases/latest) · [中文安装与卸载指南](docs/INSTALL.md) · [从源码构建](#从源码构建) · [MIT 许可](LICENSE)
 
-> 动画含局部闪烁和横向错位。下方为压缩预览，实际桌面以 24 帧/秒播放。
+> 扫描光带从上到下扫过整个显像管，Token 切换时会短暂闪烁和错位。下方预览为 12 帧/秒，实际桌面为 24 帧/秒。
 
-![奶油色电视机的屏幕上，Token 轮流切换为 Codex、Claude、Google Antigravity、DeepSeek 和 Qwen](docs/preview.gif)
+![奶油色电视机的屏幕上，Token 轮流切换为 Codex、Claude、Google Antigravity、DeepSeek 和 Qwen](docs/crt-scan.gif)
 
 ## 选哪个安装包？
 
